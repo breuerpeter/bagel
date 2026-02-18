@@ -143,8 +143,8 @@ services:
     ports:
       - "${MCP_SERVER_PORT}:${MCP_SERVER_PORT}"
       - "${JUPYTER_PORT}:${JUPYTER_PORT}"
-    # volumes:
-    #   - <path-to-local-data>:/home/ubuntu/data
+    volumes:
+      - ./logs:/home/ubuntu/data
 
   ardupilot:
     image: ghcr.io/extelligence-ai/bagel/ardupilot:latest
